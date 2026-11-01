@@ -1,4 +1,4 @@
-# WHOOP (whoop)
+# WHOOP
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,8 +64,220 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-WHOOP is a fitness and recovery wearable platform providing a REST API for accessing sleep, recovery, strain, and workout metrics from the WHOOP band via OAuth2. The WHOOP Developer Platform allows developers to build applications that access member health and performance data including physiological cycles, sleep stages, recovery scores, heart rate, body measurements, and workout records.
+WHOOP is a fitness and recovery wearable platform providing a REST API for accessing sleep, recovery, strain, and workout metrics from the WHOOP band. The API uses OAuth 2.0 authorization code flow with Bearer tokens to allow developers to build applications that access member health and performance data including physiological cycles, sleep stages, recovery scores, strain, heart rate, body measurements, and workout records.
 
-APIs.json: https://raw.githubusercontent.com/api-evangelist/whoop/refs/heads/main/apis.yml
+**Areas:** Fitness · Wearables · Health · Recovery · Sleep · Workouts · Strain · Heart Rate · Performance · Wellness
 
-Naftiko: https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=whoop-api-evangelist&utm_content=repo
+## WHOOP on APIs.io
+
+Everything profiled for WHOOP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/whoop/](https://apis.io/providers/whoop/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [WHOOP Activity ID Mapping API](https://apis.io/apis/whoop/whoop-activity-id-mapping-api/) — Utility endpoints for activity ID mapping
+- [WHOOP Cycle API](https://apis.io/apis/whoop/whoop-cycle-api/) — The Cycle API from WHOOP — 3 operation(s) for cycle.
+- [WHOOP Partner API](https://apis.io/apis/whoop/whoop-partner-api/) — Endpoints for trusted WHOOP partner operations
+- [WHOOP Recovery API](https://apis.io/apis/whoop/whoop-recovery-api/) — The Recovery API from WHOOP — 2 operation(s) for recovery.
+- [WHOOP Sleep API](https://apis.io/apis/whoop/whoop-sleep-api/) — The Sleep API from WHOOP — 3 operation(s) for sleep.
+- [WHOOP User API](https://apis.io/apis/whoop/whoop-user-api/) — Endpoints for retrieving user profile and measurement data.
+- [WHOOP Workout API](https://apis.io/apis/whoop/whoop-workout-api/) — The Workout API from WHOOP — 2 operation(s) for workout.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### GraphQL (1)
+
+GraphQL schemas.
+
+- [Moved to /providers/whoop/](https://apis.io/graphqls/whoop/whoop-graphql/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Whoop Agentic Access](https://apis.io/agentic-access/whoop/whoop-agentic-access/)
+
+#### JSON Schema (34)
+
+The data models the API reads and writes.
+
+- [ActivityIdMappingResponse](https://apis.io/schemas/whoop/whoop-activityidmappingresponse/)
+- [Appointment](https://apis.io/schemas/whoop/whoop-appointment/)
+- [CreateObservationRequest](https://apis.io/schemas/whoop/whoop-createobservationrequest/)
+- [Cycle](https://apis.io/schemas/whoop/whoop-cycle/)
+- [CycleScore](https://apis.io/schemas/whoop/whoop-cyclescore/)
+- [DiagnosticReportCreateRequest](https://apis.io/schemas/whoop/whoop-diagnosticreportcreaterequest/)
+- [LabRequisition](https://apis.io/schemas/whoop/whoop-labrequisition/)
+- [PaginatedCycleResponse](https://apis.io/schemas/whoop/whoop-paginatedcycleresponse/)
+- [PaginatedSleepResponse](https://apis.io/schemas/whoop/whoop-paginatedsleepresponse/)
+- [PartnerTokenRequest](https://apis.io/schemas/whoop/whoop-partnertokenrequest/)
+- [PartnerTokenResponse](https://apis.io/schemas/whoop/whoop-partnertokenresponse/)
+- [Patient](https://apis.io/schemas/whoop/whoop-patient/)
+- [PatientCore](https://apis.io/schemas/whoop/whoop-patientcore/)
+- [Recovery](https://apis.io/schemas/whoop/whoop-recovery/)
+- [RecoveryCollection](https://apis.io/schemas/whoop/whoop-recoverycollection/)
+- [RecoveryScore](https://apis.io/schemas/whoop/whoop-recoveryscore/)
+- [ServiceRequest](https://apis.io/schemas/whoop/whoop-servicerequest/)
+- [ServiceRequestStatusRequest](https://apis.io/schemas/whoop/whoop-servicerequeststatusrequest/)
+- [Sleep](https://apis.io/schemas/whoop/whoop-sleep/)
+- [SleepNeeded](https://apis.io/schemas/whoop/whoop-sleepneeded/)
+- [SleepScore](https://apis.io/schemas/whoop/whoop-sleepscore/)
+- [SleepStageSummary](https://apis.io/schemas/whoop/whoop-sleepstagesummary/)
+- [SleepStreamDataPoint](https://apis.io/schemas/whoop/whoop-sleepstreamdatapoint/)
+- [SleepStreamResponse](https://apis.io/schemas/whoop/whoop-sleepstreamresponse/)
+- [UnilabsAppointment](https://apis.io/schemas/whoop/whoop-unilabsappointment/)
+- …and 9 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Whoop Context](https://apis.io/jsonld/whoop/whoop-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [WHOOP API Vocabulary](https://apis.io/vocabularies/whoop/whoop-vocabulary/)
+
+#### Examples (9)
+
+Example requests and responses.
+
+- [Whoop Cycle Example](https://apis.io/examples/whoop/whoop-cycle-example/)
+- [Whoop Get Recovery Example](https://apis.io/examples/whoop/whoop-get-recovery-example/)
+- [Whoop List Sleep Example](https://apis.io/examples/whoop/whoop-list-sleep-example/)
+- [Whoop List Workouts Example](https://apis.io/examples/whoop/whoop-list-workouts-example/)
+- [Whoop Recovery Example](https://apis.io/examples/whoop/whoop-recovery-example/)
+- [Whoop Sleep Example](https://apis.io/examples/whoop/whoop-sleep-example/)
+- [Whoop User Profile Example](https://apis.io/examples/whoop/whoop-user-profile-example/)
+- [Whoop Webhook Sleep Updated Example](https://apis.io/examples/whoop/whoop-webhook-sleep-updated-example/)
+- [Whoop Workout Example](https://apis.io/examples/whoop/whoop-workout-example/)
+
+#### Collections (15)
+
+Postman and Open Collection request collections.
+
+- [WHOOP Activity ID Mapping API](https://apis.io/collections/whoop/open-whoop-activity-id-mapping-api/)
+- [WHOOP API](https://apis.io/collections/whoop/open-whoop-api/)
+- [WHOOP Activity ID Mapping Cycle API](https://apis.io/collections/whoop/open-whoop-cycle-api/)
+- [WHOOP Activity ID Mapping Partner API](https://apis.io/collections/whoop/open-whoop-partner-api/)
+- [WHOOP Activity ID Mapping Recovery API](https://apis.io/collections/whoop/open-whoop-recovery-api/)
+- [WHOOP Activity ID Mapping Sleep API](https://apis.io/collections/whoop/open-whoop-sleep-api/)
+- [WHOOP Activity ID Mapping User API](https://apis.io/collections/whoop/open-whoop-user-api/)
+- [WHOOP Activity ID Mapping Workout API](https://apis.io/collections/whoop/open-whoop-workout-api/)
+- [WHOOP Activity ID Mapping API](https://apis.io/collections/whoop/postman-whoop-activity-id-mapping-api/)
+- [WHOOP Activity ID Mapping Cycle API](https://apis.io/collections/whoop/postman-whoop-cycle-api/)
+- [WHOOP Activity ID Mapping Partner API](https://apis.io/collections/whoop/postman-whoop-partner-api/)
+- [WHOOP Activity ID Mapping Recovery API](https://apis.io/collections/whoop/postman-whoop-recovery-api/)
+- [WHOOP Activity ID Mapping Sleep API](https://apis.io/collections/whoop/postman-whoop-sleep-api/)
+- [WHOOP Activity ID Mapping User API](https://apis.io/collections/whoop/postman-whoop-user-api/)
+- [WHOOP Activity ID Mapping Workout API](https://apis.io/collections/whoop/postman-whoop-workout-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [WHOOP — jsonschema rules](https://apis.io/rules/whoop/whoop-jsonschema-spectral-rules/)
+- [WHOOP API Rules](https://apis.io/rules/whoop/whoop-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Whoop Authentication](https://apis.io/security/whoop/whoop-authentication/)
+- [Whoop Domain Security](https://apis.io/security/whoop/whoop-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Whoop Scopes](https://apis.io/scopes/whoop/whoop-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Whoop Plans Pricing](https://apis.io/plans/whoop/whoop-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Whoop Rate Limits](https://apis.io/rate-limits/whoop/whoop-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Whoop Finops](https://apis.io/finops/whoop/whoop-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.whoop.com)
+- [Documentation](https://developer.whoop.com)
+- [Getting started](https://developer.whoop.com/docs/developing/oauth/)
+- [Pricing](https://developer.whoop.com/docs/developing/getting-started/)
+- [Support](https://developer.whoop.com/docs/developing/support/)
+- [Blog](https://engineering.prod.whoop.com)
+- [Terms of service](https://www.whoop.com/legal/terms-of-use/)
+- [Privacy policy](https://www.whoop.com/legal/privacy-policy/)
+- [Status](https://status.whoop.com)
+
+## API Evangelist rating
+
+**Kin Score 47.2** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 53.3 |
+| Contract governance | 27.3 |
+| Operational transparency | 34.2 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 36.8 |
+
+**Agent readiness 35.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 32.8** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/whoop/](https://apis.io/providers/whoop/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WHOOP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/whoop/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
